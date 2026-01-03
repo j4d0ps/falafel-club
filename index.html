@@ -1,0 +1,203 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Falafel Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <div class="home-container">
+            <h1 class="title">
+                <span class="title-the">THE</span>
+                <span>FALAFEL CLUB</span>
+            </h1>
+            <nav class="navigation">
+                <a class="nav-link" onclick="showPage('menu')">MENU</a>
+                <a class="nav-link" onclick="showPage('offers')">OFFERS</a>
+                <a class="nav-link" onclick="showPage('about')">ABOUT</a>
+                <a class="nav-link" onclick="showPage('opening-times')">OPENING TIMES</a>
+                <a class="nav-link" onclick="showPage('contact')">CONTACT INFO</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- MENU PAGE -->
+    <div id="menu" class="page">
+        <button class="back-btn" onclick="showPage('home')">← HOME</button>
+        <div class="menu-container">
+            <h1 class="page-title">THE MENU*</h1>
+            <div class="menu-grid">
+                <div class="menu-item dark">
+                    <h2 class="item-name">- - FALAFEL WRAP - -</h2>
+                    <p class="item-price">-12 SAR-</p>
+                    <button class="details-btn" onclick="openModal('FALAFEL WRAP')">EXTRA DETAILS</button>
+                </div>
+                <div class="menu-item light">
+                    <h2 class="item-name">- - FALAFEL PIECES - -</h2>
+                    <p class="item-price">-2 SAR-</p>
+                    <button class="details-btn" onclick="openModal('FALAFEL PIECES')">EXTRA DETAILS</button>
+                </div>
+                <div class="menu-item dark">
+                    <h2 class="item-name">- - HUMMUS PLATE - -</h2>
+                    <p class="item-price">-4 SAR-</p>
+                    <button class="details-btn" onclick="openModal('HUMMUS PLATE')">EXTRA DETAILS</button>
+                </div>
+                <div class="menu-item light">
+                    <h2 class="item-name">- - SHAWARMA - -</h2>
+                    <p class="item-price">-14 SAR-</p>
+                    <button class="details-btn" onclick="openModal('SHAWARMA')">EXTRA DETAILS</button>
+                </div>
+                <div class="menu-item dark">
+                    <h2 class="item-name">- - AKKAWI CHEESE - -</h2>
+                    <p class="item-price">-12 SAR-</p>
+                    <button class="details-btn" onclick="openModal('AKKAWI CHEESE')">EXTRA DETAILS</button>
+                </div>
+                <div class="menu-item light">
+                    <h2 class="item-name">- - ZAATAR WRAP - -</h2>
+                    <p class="item-price">-12 SAR-</p>
+                    <button class="details-btn" onclick="openModal('ZAATAR WRAP')">EXTRA DETAILS</button>
+                </div>
+                <div class="menu-item dark">
+                    <h2 class="item-name">- - LABNEH WRAP - -</h2>
+                    <p class="item-price">-10 SAR-</p>
+                    <button class="details-btn" onclick="openModal('LABNEH WRAP')">EXTRA DETAILS</button>
+                </div>
+                <div class="menu-item light">
+                    <h2 class="item-name">- - SAUCES - -</h2>
+                    <p class="item-price">-2 SAR-</p>
+                    <button class="details-btn" onclick="openModal('SAUCES')">EXTRA DETAILS</button>
+                </div>
+                <div class="menu-item dark">
+                    <h2 class="item-name">- - SOFT DRINKS - -</h2>
+                    <p class="item-price">-3 SAR-</p>
+                    <button class="details-btn" onclick="openModal('SOFT DRINKS')">EXTRA DETAILS</button>
+                </div>
+            </div>
+            <div class="disclaimer">
+                <p>*CUSTOM REQUESTS OR ADDTIVES WILL NEED TO BE DISCUSSED WITH THE CASHIER IN YOUR SPECIFIC BRANCH</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- OFFERS PAGE -->
+    <div id="offers" class="page">
+        <button class="back-btn" onclick="showPage('home')">← HOME</button>
+        <div class="menu-container">
+            <h1 class="page-title">OFFERS</h1>
+            <div class="offers-grid">
+                <div class="offer-card dark">
+                    <h2 class="offer-name">"THE FALAFEL ENTERPRISE"</h2>
+                    <div class="divider">---------</div>
+                    <div class="offer-items">
+                        <p>4 FALAFEL WRAPS</p>
+                        <p>16 FALAFEL PIECES</p>
+                    </div>
+                    <div class="divider">---------</div>
+                    <p class="offer-price">10 SAR</p>
+                </div>
+                <div class="offer-card light">
+                    <h2 class="offer-name">"THE GATHERING"</h2>
+                    <div class="divider">---------</div>
+                    <div class="offer-items">
+                        <p>5 SHAWARMA</p>
+                        <p>10 RANDOMIZED SAUCES</p>
+                        <p>3 FALAFEL WRAPS</p>
+                        <p>2 HUMMUS PLATES</p>
+                        <p>32 FALAFEL PIECES</p>
+                        <p>10 SOFT DRINKS</p>
+                    </div>
+                    <div class="divider">---------</div>
+                    <p class="offer-price">45 SAR</p>
+                </div>
+                <div class="offer-card dark">
+                    <h2 class="offer-name">SIDE NOTE:</h2>
+                    <div class="divider">---------</div>
+                    <div class="offer-items">
+                        <p>ANY ORDERS OVER 100SAR ARE IMMEDIETLY QUARTER THE PRICE (25% OFF)</p>
+                    </div>
+                    <div class="divider">---------</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about" class="page">
+        <button class="back-btn" onclick="showPage('home')">← HOME</button>
+        <div class="menu-container">
+            <h1 class="page-title">ABOUT</h1>
+            <div class="about-content">
+                <div class="about-card dark">
+                    <p class="about-text">
+                        *The Falafel Club celebrates the rich culinary heritage of Palestine and the Levant. Our recipes have been passed down through generations, bringing authentic flavors from the streets of Jerusalem, Ramallah, and Damascus to your table. Every wrap we serve carries centuries of tradition, made with love and the finest ingredients.
+                    </p>
+                    <p class="family-note">*(family owned business)</p>
+                </div>
+                <div class="about-card light">
+                    <p class="mission-text">
+                        10% of all income is sent to hungry Palestinians in Gaza and Syrians.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- OPENING TIMES PAGE -->
+    <div id="opening-times" class="page">
+        <button class="back-btn" onclick="showPage('home')">← HOME</button>
+        <div class="menu-container">
+            <h1 class="page-title">OPENING TIMES</h1>
+            <div class="times-content">
+                <div class="times-card dark">
+                    <p class="notice-text">
+                        Please consider time zones (gmt +3) and closing during prayer times
+                    </p>
+                </div>
+                <div class="times-card light">
+                    <div class="schedule">
+                        <p class="day-time">Sunday: 5am - 9pm</p>
+                        <p class="day-time right-align">Monday: 5am - 9pm</p>
+                        <p class="day-time">Tuesday: 5am - 9pm</p>
+                        <p class="day-time right-align">Wednesday: 5am - 9pm</p>
+                        <p class="day-time">Thursday: 5am - 9pm</p>
+                        <p class="day-time right-align">Friday: 6am - 1am</p>
+                        <p class="day-time">Saturday: 6am – 1am</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div id="contact" class="page">
+        <button class="back-btn" onclick="showPage('home')">← HOME</button>
+        <div class="menu-container">
+            <h1 class="page-title">CONTACT INFORMATION</h1>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-item"><strong>E-Mail:</strong> @flafel.club2022@gmail.com</p>
+                    <p class="contact-item"><strong>Phone Number:</strong> 054-111-4327</p>
+                    <p class="contact-item"><strong>Instagram:</strong> @the.falafel.club</p>
+                    <p class="contact-item"><strong>TikTok:</strong> @falafel.club</p>
+                </div>
+                <div class="developer-credit">
+                    <p>Website Developer Instagram: @jadkhlaif</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL FOR MENU DETAILS -->
+    <div id="detailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
